@@ -1,0 +1,7 @@
+keys/
+*.key
+*.pem
+*.sig
+replica_sd_*/
+offhost_mirror_*/
+rebuilt_node_*/
